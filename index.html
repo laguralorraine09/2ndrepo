@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Online CV | Lorraine Lagura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="cv-wrap">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img src="assets/images.jpg" alt="Profile photo" width="200" height="200">
+      <h1>Lorraine Lagura</h1>
+      <p class="role">IT Student · BSIT</p>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Contact</div>
+        <div class="contact-item">
+          <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2 4l6 5 6-5"/>
+            <rect x="1" y="3" width="14" height="10" rx="1.5"/>
+          </svg>
+          <a href="mailto:lagura.lorraine09@gmail.com" class="email-link">
+            lagura.lorraine09@gmail.com
+          </a>
+        </div>
+        <div class="contact-item">
+          <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="8" cy="6" r="2.5"/>
+            <path d="M8 1C5.24 1 3 3.24 3 6c0 4 5 9 5 9s5-5 5-9c0-2.76-2.24-5-5-5z"/>
+          </svg>
+          <span>Cagayan de Oro, PH</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Personal</div>
+        <div class="personal-item">
+          <span class="personal-label">Age</span>
+          <span class="personal-value">21</span>
+        </div>
+        <div class="personal-item">
+          <span class="personal-label">Birthday</span>
+          <span class="personal-value">April 2, 2005</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Interests</div>
+        <div class="interests">
+          <span class="interest-tag">Poetry</span>
+          <span class="interest-tag">Movies</span>
+          <span class="interest-tag">Dancing</span>
+          <span class="interest-tag">Music</span>
+          <span class="interest-tag">Cultures</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Technical Skills</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-name">
+            <span>HTML</span>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="width: 85%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-name">
+            <span>CSS</span>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="width: 72%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-name">
+            <span>JavaScript</span>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" style="width: 65%"></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Header -->
+    <header class="cv-header">
+      <div class="eyebrow">Curriculum Vitae · 2026</div>
+      <h2>Hello, I'm <em>Lorraine</em> —<br>an IT student who loves to build.</h2>
+      <p>Second-year Bachelor of Science in Information Technology student at USTP–CDO Campus. Passionate about understanding how technology works, from programming and system development to basic networking.</p>
+      <button id="themeToggle">Toggle Dark Mode</button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="cv-main">
+
+      <section class="section">
+        <div class="section-title">Education</div>
+        <div class="edu-item">
+          <div class="edu-year">2024–2028</div>
+          <div class="edu-content">
+            <div class="edu-degree">BS Information Technology</div>
+            <div class="edu-school">USTP – CDO Campus · College</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">2021–2023</div>
+          <div class="edu-content">
+            <div class="edu-degree">Senior High School</div>
+            <div class="edu-school">Kauswagan National High School</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">2017–2021</div>
+          <div class="edu-content">
+            <div class="edu-degree">High School</div>
+            <div class="edu-school">Don Mariano Canoy Colleges</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">Skills &amp; Technologies</div>
+        <div class="skills-chips">
+          <span class="skill-chip"><span class="dot"></span>HTML5</span>
+          <span class="skill-chip"><span class="dot"></span>CSS3</span>
+          <span class="skill-chip"><span class="dot"></span>JavaScript</span>
+          <span class="skill-chip"><span class="dot"></span>Frontend Development</span>
+          <span class="skill-chip"><span class="dot"></span>Responsive Design</span>
+          <span class="skill-chip"><span class="dot"></span>Backend (Learning)</span>
+          <span class="skill-chip"><span class="dot"></span>Basic Networking</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">Get in Touch</div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group full">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="What's on your mind?"></textarea>
+          </div>
+        </div>
+        <button type="button" id="submitBtn">Send Message</button>
+        <div id="formAlert" class="alert"></div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="cv-footer">
+      <p>&copy; 2026 Lorraine Lagura · All rights reserved</p>
+    </footer>
+
+  </div>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
